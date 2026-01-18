@@ -1,0 +1,8 @@
+TransactionID|Date|ProductID|ProductName|Quantity|UnitPrice|CustomerID|Region
+T001|2024-12-01|P101|Laptop|2|45000|C001|North
+T002|2024-12-01|P102|Mouse,Wireless|5|500|C002|South
+T003|2024-12-02|P103|Keyboard|3|1,500|C003|East
+X004|2024-12-02|P104|Monitor|1|10000|C004|West
+T005|2024-12-03|P105|Headphones|0|2000|C005|North
+T006|2024-12-03|P106|Webcam|2|-500|C006|South
+T007|2024-12-04|P107|USB Drive|10|500||East

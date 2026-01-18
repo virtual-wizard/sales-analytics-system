@@ -1,0 +1,4 @@
+TransactionID|Date|ProductID|ProductName|Quantity|UnitPrice|CustomerID|Region|API_Category|API_Brand|API_Rating|API_Match
+T001|2024-12-01|P101|Laptop|2|45000.0|C001|North|N/A|N/A|0.0|False
+T002|2024-12-01|P102|MouseWireless|5|500.0|C002|South|N/A|N/A|0.0|False
+T003|2024-12-02|P103|Keyboard|3|1500.0|C003|East|N/A|N/A|0.0|False
